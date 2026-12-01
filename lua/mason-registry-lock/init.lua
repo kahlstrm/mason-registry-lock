@@ -1,5 +1,5 @@
 local M = {}
 
-M.registry_release = "github:mason-org/mason-registry@2026-11-29-glib-pail"
+M.registry_release = "github:mason-org/mason-registry@2026-11-30-sudden-disk"
 
 return M
