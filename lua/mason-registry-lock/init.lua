@@ -1,5 +1,5 @@
 local M = {}
 
-M.registry_release = "github:mason-org/mason-registry@2026-12-04-flawed-wing"
+M.registry_release = "github:mason-org/mason-registry@2026-12-04-female-copper"
 
 return M
